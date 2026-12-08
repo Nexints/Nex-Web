@@ -1,5 +1,6 @@
 
 const { createServer } = require("node:http");
+const { getRedirect } = require("../config/redirects.js");
 const { log } = require("@nexint/lumina/core/log.mjs");
 
 let server = null;
@@ -15,7 +16,19 @@ module.exports = {
         const host = process.env.HOST ?? "0.0.0.0";
         const port = Number(process.env.PORT ?? 3000);
 
-        server = createServer(handler);
+        server = createServer((request, response) => {
+            const redirect = getRedirect(request.url);
+
+            if (redirect) {
+                response.writeHead(redirect.status, {
+                    Location: redirect.location
+                });
+
+                return response.end();
+            }
+
+            return handler(request, response);
+        });
 
         await new Promise((resolve, reject) => {
             server.once("error", reject);
