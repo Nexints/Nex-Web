@@ -1,6 +1,7 @@
 <script lang="ts">
     import Navbar from "../lib/Navbar.svelte";
     import "../app.css";
+    import { page } from "$app/state";
     import { setContext } from "svelte";
 
     let { children } = $props();
@@ -68,6 +69,9 @@
 Background div!
 -->
 
+{#if page.url.pathname === "/v2" || page.url.pathname.startsWith("/v2/")}
+    {@render children()}
+{:else}
 <div class="relative min-h-screen overflow-hidden">
     <!-- Light background -->
     <div
@@ -121,3 +125,4 @@ Background div!
         </footer>
     </div>
 </div>
+{/if}
