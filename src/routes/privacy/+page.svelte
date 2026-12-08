@@ -8,83 +8,110 @@
     const CONFIG = {
         privacy: {
             name: "Privacy Policy",
-            desc: "Version 1.1.1 - Last updated 3/1/2026",
-            lastUpdated: "2/22/2026",
+            desc: "Version 2.0.0 - Last updated 12/8/2026",
+            lastUpdated: "12/8/2026",
             content: [
                 {
-                    name: "What personal information do we process?",
+                    name: "Scope and accountability",
                     content: [
-                        `When you visit, use, or navigate our Services, we may
-                                process personal information depending on how you interact with us and the Services, the choices
-                                you make, and the products and features you use. Learn more about personal information you
-                                disclose to us.`,
+                        "Nexint is an independent creator and developer based in Ontario, Canada. This policy covers Nexint-operated websites, Discord applications, APIs, Sonolus services and related community features. The operator of Nexint is responsible for privacy inquiries and the personal information under its control. Contact business@nexint.ca.",
+                        "Independent Discord servers, third-party Sonolus servers and self-hosted copies of our software may have their own operators and privacy practices.",
                     ],
                 },
                 {
-                    name: "Do we process any sensitive personal information?",
+                    name: "Information we collect",
                     content: [
-                        `Some of the information may be
-                                considered "special" or "sensitive" in certain jurisdictions, for example your racial or ethnic
-                                origins, sexual orientation, and religious beliefs. We do not process sensitive personal
-                                information.`,
+                        "Depending on the service, we receive account identifiers, usernames, display names, avatars, server and channel identifiers, commands, feature usage, timestamps, technical errors and performance information from Discord, Sonolus, your interactions and service infrastructure.",
+                        "We may retain virtual currency balances, inventory, experience, preferences, interactions and other game or community records. Virtual currency records are not bank account or payment card information.",
+                        "Community features may store comments, likes, account associations, moderation records and session information. Messages processed for moderation or submitted voluntarily may contain sensitive information; please avoid providing unnecessary sensitive details.",
                     ],
                 },
                 {
-                    name: "Do we collect any information from third parties?",
+                    name: "Discord moderation and logging",
                     content: [
-                        `We do not collect any information from
-                                third parties.`,
+                        "Where enabled by server administrators, our bots may inspect messages for spam, prohibited words, links and other rule violations, and automatically delete messages, warn users or restrict access. Moderation cases may include user and moderator identifiers, reasons and timestamps.",
+                        "Edited or deleted message content and associated account details may be forwarded to configured Discord moderation channels. Server administrators and authorized members may retain or access these messages independently of Nexint. Contact the relevant server administrator for records under their control.",
+                        "Contact us to challenge an automated restriction imposed by Nexint or request human review. Server-specific decisions may need to be addressed by that server's administrators.",
                     ],
                 },
                 {
-                    name: "How do we process your information?",
+                    name: "Why we process information",
                     content: [
-                        `We process your information to provide, improve, and
-                                administer our Services, communicate with you, for security and fraud prevention, and to comply
-                                with law. We may also process your information for other purposes with your consent. We process
-                                your information only when we have a valid legal reason to do so.`,
+                        "We use information to provide requested features, authenticate accounts, maintain virtual profiles, operate community functions, enforce rules, prevent abuse, diagnose errors, measure service reliability and usage, respond to inquiries and meet legal obligations.",
+                        "Where consent is required, we rely on meaningful consent and provide choices where applicable. Where European data protection law applies, processing necessary to provide requested services may rely on contractual necessity; proportionate security, moderation and operational analytics may rely on legitimate interests, subject to individual rights; legal obligations and consent apply where appropriate.",
+                        "Some information is necessary to provide particular features. Withholding or deleting it may prevent those features from working. We do not sell personal information, use it for targeted advertising, or use personal information collected through these services to train AI models or send it to AI providers for processing.",
                     ],
                 },
                 {
-                    name: "In what situations and with which types of parties do we share personal information?",
+                    name: "Cookies and authentication",
                     content: [
-                        `We
-                                may share information in specific situations and with specific categories of third parties.`,
+                        "Authenticated website features may use essential cookies to maintain sessions and protect sign-in flows. Discord sign-in receives account profile information from Discord. The Nexint dashboard session is normally valid for up to 24 hours; Sonolus community sessions may remain valid for up to 30 days.",
+                        "Signing out removes the relevant local session where supported. You can also manage cookies in your browser, although disabling essential cookies may prevent authentication.",
                     ],
                 },
                 {
-                    name: "How do we keep your information safe?",
+                    name: "Sharing and public information",
                     content: [
-                        `We have adequate organizational and technical
-                                processes and procedures in place to protect your personal information. However, no electronic
-                                transmission over the internet or information storage technology can be guaranteed to be 100%
-                                secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized
-                                third parties will not be able to defeat our security and improperly collect, access, steal, or
-                                modify your information.`,
+                        "Information may be processed by hosting, storage, backup and communications providers supporting the services, including OVHcloud and netcup where used. Discord and Sonolus receive information necessary for their integrations. Public comments and display names may be visible to other users; moderation information may be visible to authorized server staff.",
+                        "We may disclose information when legally required or otherwise lawfully necessary to protect rights, safety or security. Third-party services have their own privacy policies.",
                     ],
                 },
                 {
-                    name: "What are your rights?",
+                    name: "International processing",
                     content: [
-                        `Depending on where you are located geographically, the applicable
-                                privacy law may mean you have certain rights regarding your personal information.`,
+                        "Nexint operates from Canada and uses infrastructure that may be located in other countries. Information may therefore be stored or accessed outside your country and be subject to local laws and lawful government access.",
+                        "Contact us for information about relevant processing locations and applicable transfer safeguards. Where required, international transfers must use a lawful transfer mechanism.",
                     ],
                 },
                 {
-                    name: "How do you exercise your rights?",
+                    name: "Retention and backups",
                     content: [
-                        `The easiest way to exercise your rights is by
-                                submitting a data subject access request, or by contacting us. We will consider and act upon any
-                                request in accordance with applicable data protection laws.`,
+                        "Account, virtual economy and community records may remain while features are used or until deletion is requested. Moderation and abuse-prevention records may be retained where necessary for safety, dispute resolution or legal obligations. Identifiable analytics and technical logs are retained according to operational needs; aggregate statistics that no longer identify individuals may be retained longer.",
+                        "Database backups are generally created hourly. Retention varies by service and backup configuration; deleted records may remain in restricted recovery copies until those copies expire. Restoring a backup may require reapplying deletion requests. We do not guarantee immediate removal from every backup.",
+                        "We aim to remove or anonymize information when it is no longer needed for its stated purposes, subject to applicable legal requirements.",
+                    ],
+                },
+                {
+                    name: "Security and incidents",
+                    content: [
+                        "We use safeguards including access restrictions and authenticated sessions where applicable. No system is completely secure. Encryption at rest has not been verified across all storage and backup systems; we do not represent that every stored record is encrypted.",
+                        "If a personal information breach occurs, we will assess it and notify affected individuals and authorities, and maintain incident records, as required by applicable law.",
+                    ],
+                },
+                {
+                    name: "Opt-out and deletion",
+                    content: [
+                        "Supported Discord bots offer /data-opt-out, which requests removal of supported personal profiles and identifiable usage records and may reset virtual currency, inventory and other progress across connected bots. A minimal account identifier may be retained to remember your opt-out choice.",
+                        "This command does not necessarily remove moderation records, public content, independent server logs, backups or information held by separate services. Contact us for additional deletion requests, including if you cannot access the command.",
+                        "We will assess deletion requests under applicable law and platform requirements. Information may be retained only where a valid basis permits or requires retention.",
+                    ],
+                },
+                {
+                    name: "Your privacy rights and requests",
+                    content: [
+                        "Depending on applicable law, you may request access, correction, deletion, restriction, portability, withdrawal of consent or objection to processing. Withdrawal does not invalidate earlier lawful processing. You may also challenge our privacy practices.",
+                        "Email business@nexint.ca with the subject Privacy Request, the relevant service, your account identifier and the action requested. We may ask for proportionate proof of account ownership. Do not send passwords, session tokens or unnecessary identity documents. No special form is required.",
+                        "We will respond within applicable statutory deadlines and explain any lawful refusal or limitation. You may complain to the Office of the Privacy Commissioner of Canada (priv.gc.ca) or your applicable local data protection authority.",
+                    ],
+                },
+                {
+                    name: "Children and young users",
+                    content: [
+                        "Services are not intended for children below the minimum age required by the relevant platform or applicable law. Where parental or guardian consent is legally required, it must be obtained before processing that requires it. Contact us if you believe a child has provided information unlawfully so we can assess and address the situation.",
+                    ],
+                },
+                {
+                    name: "Changes to this policy",
+                    content: [
+                        "We may update this policy to reflect changes to services, processing practices or legal requirements. Material changes will be communicated as required by law, and new consent will be sought where necessary. The version and update date appear above.",
                     ],
                 },
             ],
             disclaimer: [
                 {
-                    name: "Want to learn more about what we do with any information we collect?",
+                    name: "Drafting disclosure",
                     content: [
-                        `Review the Privacy
-                                Notice in full. We will update this privacy notice as necessary to stay compliant with relevant laws.`,
+                        "I am an independent creator and developer, not a lawyer. I used generative AI to assist with drafting this policy. It has not been professionally reviewed by a lawyer. This disclosure does not limit your statutory privacy rights or Nexint's legal obligations.",
                     ],
                 },
             ],
