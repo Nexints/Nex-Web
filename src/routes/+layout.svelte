@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Navbar from "#lib/Navbar.svelte";
+    import Navbar from "../lib/Navbar.svelte";
     import "../app.css";
     import { setContext } from "svelte";
 
