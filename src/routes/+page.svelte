@@ -8,7 +8,7 @@
       name: "Nexint",
       blurb: "Hi, I'm Nexint!",
       initials: "Nex.",
-      title: "Content Creator / Content Creator",
+      title: "Coder / Content Creator",
       profileImage: "/pfp.png",
       paragraph: [
         "Working to make the best videos, code and projects for you!",
