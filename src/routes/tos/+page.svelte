@@ -22,24 +22,30 @@
         },
         terms: {
             name: "Nexint Terms and Conditions",
-            version: "Version 5.0.0",
+            version: "Version 5.0.1",
             lastUpdated: "December 8, 2026",
             content: [
                 {
+                    name: "AI Disclosure",
+                    content: [
+                        "I am an independent creator, not a lawyer. These Terms and Conditions were drafted with the assistance of generative AI to help communicate my licensing intentions more clearly. They have not been professionally reviewed by a lawyer. I remain responsible for the policies and permissions outlined in this document.",
+                    ],
+                },
+                {
                     "name": "Allowed Use Cases",
                     "content": [
-                        "Subject to these terms and any applicable asset-specific licence, Nexint grants you a non-exclusive, worldwide, royalty-free permission to use material that Nexint owns or is authorized to license, including in original monetized content if you meet the commercial eligibility requirements below.",
-                        "Personal, non-commercial downloading and local playback are permitted where lawfully available. Public use requires attribution unless an applicable licence expressly provides otherwise.",
-                        "You may record, upload and monetize your own gameplay of Nexint charts. You may also create genuinely transformative works incorporating licensed Nexint material. Have fun and make something of your own!"
+                        "You are welcome to use my work in your own content, anywhere in the world, without paying royalties to me. This permission is non-exclusive, covers only material I own or can license, and is subject to these terms and any separate licence. Monetization is allowed within the commercial limits below.",
+                        "Feel free to download and play my work privately for non-commercial purposes where it is lawfully available. If you use it publicly, please credit me unless the applicable licence says otherwise.",
+                        "Yes, you can upload and monetize your own gameplay of my charts! You can also make original, transformative content using my work, subject to these terms. Have fun!"
                     ]
                 },
                 {
                     "name": "Forbidden Use Cases",
                     "content": [
-                        "Do not redistribute or repost Nexint material substantially unchanged, including standalone asset uploads, unless separately authorized. Credit alone does not authorize redistribution.",
-                        "Do not use licensed material or services to promote hatred, unlawful discrimination, harassment or unlawful activity under applicable law.",
-                        "Do not use Nexint material for training, fine-tuning, evaluating or supplying inputs to generative AI systems without express written permission, except where applicable law or a controlling licence permits such use.",
-                        "Do not falsely claim ownership, affiliation, sponsorship or endorsement. For collaborations, obtain permission from the relevant rights holders before reuse unless an applicable licence already authorizes it."
+                        "Please do not simply reupload my work or distribute the original assets without permission. Giving credit does not make an otherwise unauthorized repost acceptable.",
+                        "Do not use my work or services to promote hatred, unlawful discrimination, harassment or illegal activity.",
+                        "Do not use my work to train, fine-tune, evaluate or provide inputs to generative AI systems without my express written permission, unless the law or an applicable licence permits it.",
+                        "Do not claim my work as your own or pretend to be affiliated with, sponsored or endorsed by me. For collaborations, ask the relevant rights holders for permission unless the applicable licence already allows your use."
                     ]
                 }
             ],
@@ -47,50 +53,50 @@
                 {
                     "name": "Scope and Definitions",
                     "content": [
-                        "Nexint means the operator and creator publishing under the Nexint name and associated brands. Products include charts, music, videos, software and other materials; services include websites, bots and hosted applications.",
-                        "These terms govern permissions granted by Nexint and use of its services where these terms are brought to your attention and accepted as required by law. Separate product terms, written permissions and asset-specific licences control to the extent of any conflict within their scope.",
-                        "Nexint retains rights in its own contributions. Third-party music, game assets, engines and collaborative contributions remain subject to their respective owners' rights. Nexint does not grant rights it does not hold. Nothing here limits statutory exceptions or other rights that cannot lawfully be restricted."
+                        "When I refer to Nexint, I mean myself as the creator and operator of Nexint and its associated brands. Products include my charts, music, videos, software and other materials. Services include my websites, bots and hosted applications.",
+                        "These terms explain what I allow you to do with my work and how you may use my services, where the terms have been communicated and accepted as required by law. If a project has its own terms, licence or written permission, those take priority where they conflict.",
+                        "I retain the rights to my own contributions. Music, game assets, engines and other people's contributions still belong to their respective rights holders. I cannot give you rights I do not have. Nothing in these terms takes away rights or exceptions protected by law."
                     ]
                 },
                 {
                     "name": "Attribution and Transformative Use",
                     "content": [
-                        "For public reuse, identify Nexint and provide a direct link to the original asset in the description, credits or another reasonably prominent location. For charts, https://sono.nexint.ca/levels is acceptable if an individual source link is unavailable.",
-                        "A transformative work must add substantial original creative contribution in good faith, rather than merely repackaging the original. Your own chart gameplay is expressly permitted under these terms, subject to third-party rights.",
-                        "Where a separate licence applies, follow its attribution and reuse requirements."
+                        "When using my work publicly, credit Nexint and link to the original asset in your description, credits or another visible place. For charts, https://sono.nexint.ca/levels is fine if an individual source link is unavailable.",
+                        "Add something substantial and original to my work in good faith, rather than just repackaging it. Your own chart gameplay is explicitly allowed, subject to third-party rights.",
+                        "If a project has its own licence, follow that licence's credit and reuse requirements."
                     ]
                 },
                 {
                     "name": "Commercial Use and Brand Guidelines",
                     "content": [
-                        "Commercial use and monetization under this general permission are limited to individuals and organizations with total annual gross revenue below USD $1,000,000. Those at or above that threshold must obtain prior written permission for commercial use not otherwise authorized by a separate licence.",
-                        "Please consider waiting until the official chart preview or video is released before publishing gameplay, unless the chart is more than one month old. This is a voluntary courtesy, not a condition of permission.",
-                        "Fan accounts must clearly identify themselves as unofficial. Do not imply official affiliation or endorsement. Software is proprietary unless expressly licensed otherwise; no permission to redistribute or modify proprietary software is granted except as expressly authorized or permitted by law."
+                        "You may use and monetize my work commercially under these terms if your total annual gross revenue is below USD $1,000,000. If you or your organization meet or exceed that amount, please obtain written permission first, unless a separate licence already allows the use.",
+                        "I'd appreciate it if you waited until my official chart preview or video is released before uploading gameplay, unless the chart is over a month old. This is a suggestion, not a requirement.",
+                        "If you run a fan account, make it clear that it is unofficial. Please don't imply that I endorse or operate it. My software is proprietary unless explicitly licensed otherwise; redistribution and modification require permission unless allowed by law."
                     ]
                 },
                 {
                     "name": "Enforcement and Changes",
                     "content": [
-                        "If you breach these terms or applicable platform rules, Nexint may send notice by email or direct message describing the breach. You have seven days from sending of notice to correct it. Timely correction prevents termination for that breach.",
-                        "Continued harassment is a breach subject to the same notice and cure process. Temporary protective restrictions may be imposed where reasonably necessary to address immediate security, safety or legal risks; this does not eliminate the cure period for ordinary breaches.",
-                        "If a breach remains uncorrected, Nexint may terminate the affected permission or service access. Contact business@nexint.ca to dispute a restriction or request additional licensing.",
-                        "Changes take effect no earlier than 14 days after publication, subject to any additional notice or consent required by law. Changes apply prospectively and do not retroactively invalidate previously authorized uses or override separate licences."
+                        "If you break these terms or applicable platform rules, I may contact you by email or DM explaining the issue. You have seven days from when I send the notice to fix it. If you fix it in time, I will not terminate your permission or access for that breach.",
+                        "Continued harassment also breaks these terms and follows the same seven-day process. I may temporarily restrict access when reasonably necessary to address an immediate security, safety or legal risk. Ordinary violations still have the seven-day correction period.",
+                        "If the issue is not fixed in time, I may revoke the affected permission or service access. If you think I made a mistake or need additional licensing, email business@nexint.ca.",
+                        "I may update these terms, but changes will not take effect until at least 14 days after publication, or later if the law requires additional notice or consent. Updates do not retroactively invalidate previously authorized uses or override separate licences."
                     ]
                 },
                 {
                     "name": "Availability, Liability and Disputes",
                     "content": [
-                        "Products and services are provided as is and as available, without warranties to the extent permitted by law. Availability, compatibility and uninterrupted operation are not guaranteed.",
-                        "To the extent permitted by applicable law, Nexint is not liable for indirect, incidental, special or consequential losses, including lost profits or data. Nothing excludes liability or remedies that cannot lawfully be excluded.",
-                        "Third-party copyright claims may occur even for uses permitted by Nexint. Dispute a claim only if you have a good-faith basis and the necessary rights.",
+                        "I provide my products and services as is and as available, without warranties to the extent permitted by law. I cannot guarantee that everything will stay online, work with every device or operate without interruption.",
+                        "To the extent permitted by law, I am not responsible for indirect, incidental, special or consequential losses, including lost profits or data. This does not exclude liability or remedies that the law protects.",
+                        "You may still receive copyright claims from other rights holders even if I allow your use. Only dispute a claim if you have the necessary rights and a good-faith reason to do so.",
                         "These terms are governed by the laws of Ontario and applicable federal laws of Canada. Disputes may be brought before competent courts in Ontario, subject to mandatory consumer protections and jurisdictional rights. If a provision is unenforceable, the remaining provisions continue to apply."
                     ]
                 },
                 {
                     "name": "Privacy",
                     "content": [
-                        "See https://www.nexint.ca/privacy/ for information about personal data handling. Acceptance of these terms does not substitute for consent where separate consent is required by law.",
-                        "Analytics opt-outs are available in supported projects, including MikuBot. Contact business@nexint.ca for privacy or licensing inquiries."
+                        "My privacy policy is available at https://www.nexint.ca/privacy/. It explains how I handle personal data. Agreeing to these terms does not replace separate consent where the law requires it.",
+                        "You can opt out of analytics in supported projects, including MikuBot. For privacy or licensing questions, contact business@nexint.ca."
                     ]
                 }
             ],
