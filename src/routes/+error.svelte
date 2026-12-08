@@ -1,8 +1,8 @@
 <script lang="ts">
     import { page } from "$app/state";
-    import { base } from "$app/paths";
+    import { resolve } from "$app/paths";
 
-    const home = `${base}/`;
+    const home = resolve("/");
 
     import { getContext } from "svelte";
 
