@@ -22,22 +22,51 @@
         },
         copyright: {
             name: "Copyright Notice",
-            version: "Version 2.0.0",
+            version: "Version 2.1.0",
             lastUpdated: "December 8, 2026",
             content: [
                 {
-                    "name": "Copyright and Permissions",
+                    "name": "AI Disclosure",
                     "content": [
-                        "Nexint reserves all rights in material it owns, except where permission is granted under the Nexint Terms and Conditions, an applicable asset-specific licence, written authorization or applicable law.",
-                        "Third-party and collaborative material remains subject to the rights of its respective owners. Do not imply affiliation or endorsement without authorization.",
-                        "For permitted uses, attribution, commercial eligibility, enforcement and changes, see https://nexint.ca/tos. This notice does not override those terms or separate licences."
+                        "I'm an independent creator and developer, not a lawyer. I used generative AI to help draft this notice and the associated legal terms because I do not have legal drafting expertise. Neither document has been professionally reviewed by a lawyer."
                     ]
                 },
                 {
-                    "name": "Legal Disclaimer",
+                    "name": "Copyright and Reservation of Rights",
                     "content": [
-                        "Products and services are provided as is and as available, subject to the warranty and liability provisions in the Nexint Terms and Conditions and mandatory applicable law.",
-                        "For copyright or licensing inquiries, contact business@nexint.ca."
+                        "All rights in original material owned or controlled by Nexint are reserved except to the extent expressly granted by an applicable licence, the Nexint Terms and Conditions, written authorization or applicable law.",
+                        "Public availability, free access, attribution or the absence of a copyright notice does not by itself grant permission to reproduce, redistribute, modify or commercially exploit protected material. Copyright protection is not dependent on active monitoring or enforcement.",
+                        "Software is governed by its applicable project-specific licence. Nothing in this notice restricts rights granted under an open-source licence or applicable statutory exceptions."
+                    ]
+                },
+                {
+                    "name": "Third-Party Rights and Affiliation",
+                    "content": [
+                        "Third-party music, game assets, software, trademarks and collaborative contributions remain subject to their respective rights holders. Nexint grants permission only to the extent of the rights Nexint owns or controls.",
+                        "Permission to use Nexint material does not constitute clearance of third-party rights or authorization to imply official affiliation, endorsement or sponsorship. Users are responsible for obtaining any additional permissions required for their intended use."
+                    ]
+                },
+                {
+                    "name": "Copyright Complaints and Platform Procedures",
+                    "content": [
+                        "Copyright concerns may be submitted to business@nexint.ca. Please identify the protected work, the material in question, its location, your relationship to the rights holder and a means of contacting you. Provide accurate information and identify any relevant authorization or licence.",
+                        "Nexint may investigate complaints, seek clarification, correct attribution, restrict access or remove material as appropriate. Nexint does not guarantee a particular outcome or response time except where required by law.",
+                        "Content hosted on Discord or other third-party platforms is also subject to their applicable rules and copyright reporting procedures. This notice does not replace those procedures or limit any statutory notice, response or dispute rights."
+                    ]
+                },
+                {
+                    "name": "Enforcement and Non-Waiver",
+                    "content": [
+                        "Nexint reserves the right to enforce its intellectual property rights and seek remedies available under applicable law. A decision not to investigate or pursue a particular use does not, by itself, constitute permission or a waiver of rights.",
+                        "Enforcement remains subject to applicable law, controlling licences and the notice and correction procedures in the Nexint Terms and Conditions. Nothing in this notice authorizes knowingly inaccurate copyright complaints or restricts lawful uses."
+                    ]
+                },
+                {
+                    "name": "Legal Disclaimer and Applicable Terms",
+                    "content": [
+                        "Products and services are provided as is and as available, subject to the warranty and liability provisions in the Nexint Terms and Conditions and mandatory applicable law. Nexint does not warrant that third-party rights have been cleared for every intended use.",
+                        "For permitted uses, attribution, commercial eligibility, enforcement and amendments, see https://nexint.ca/tos. This notice does not override those terms, applicable project-specific licences, written agreements or mandatory law.",
+                        "For copyright, licensing or permission inquiries, contact business@nexint.ca."
                     ]
                 }
             ],
