@@ -1,6 +1,10 @@
+<script>
+    import "../videos.css";
+</script>
+
 <svelte:head>
     <title>Nexint's Website</title>
-    <link rel="stylesheet" href="/v2/videos.css" />
+    
 </svelte:head>
 
 <div class="legacy-v2">
