@@ -1,16 +1,4 @@
-/* V2 uses browser defaults, not Tailwind Preflight. The zero-specificity reset
-   lets the original legacy selectors override it without !important. */
-:where(.legacy-v2, .legacy-v2 *, .legacy-v2 *::before, .legacy-v2 *::after) {
-    all: revert;
-}
-
-.legacy-v2 {
-    min-height: 100vh;
-    font-size: 16px;
-    line-height: normal;
-}
-
-/* website lol*/
+/* Legacy V2 styles, isolated from V3. */
 
 .legacy-v2 {
     padding: 0 0;
@@ -404,7 +392,7 @@
 
     font-family: "Poppins", sans-serif;
     font-weight: 700;
-    font-size: 16px;
+    font-size: 24px;
     margin: 10px 15px;
 }
 
