@@ -524,3 +524,13 @@
 .legacy-v2 .hidden {
     opacity: 0%;
 }
+
+/* Keep navigation labels independent of shared typography and utility classes. */
+.legacy-v2 .navbarpad button > p.desc,
+.legacy-v2 .footerpad button > p.desc,
+.legacy-v2 .navbar button > p.desc,
+.legacy-v2 .footer button > p.desc {
+    font-size: 16px !important;
+    line-height: normal;
+    margin: 10px 15px;
+}
