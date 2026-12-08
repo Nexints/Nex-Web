@@ -1,5 +1,31 @@
-.legacy-v2 { min-height: 100vh; font-family: initial; }
-.legacy-v2 p { margin: 1em 0; }
+/* Restore the browser defaults used by the original V2 site, independently of Tailwind. */
+.legacy-v2 {
+    min-height: 100vh;
+    font-family: serif;
+    font-size: 16px;
+    line-height: normal;
+}
+
+.legacy-v2 *,
+.legacy-v2 *::before,
+.legacy-v2 *::after {
+    box-sizing: content-box;
+}
+
+.legacy-v2 p {
+    margin: 1em 0;
+}
+
+.legacy-v2 button {
+    font: 13.3333px Arial, sans-serif;
+    padding: 2px 6px;
+}
+
+.legacy-v2 img {
+    display: inline;
+    max-width: none;
+    height: auto;
+}
 /* website lol*/
 
 .legacy-v2 {
@@ -212,7 +238,7 @@
 .legacy-v2 .title {
     font-family: "Poppins", sans-serif;
     font-weight: 700;
-    font-size: 36;
+    font-size: 36px;
     margin: 10px 15px;
 }
 
@@ -220,7 +246,7 @@
 .legacy-v2 .header {
     font-family: "Poppins", sans-serif;
     font-weight: 700;
-    font-size: 24;
+    font-size: 24px;
     margin: 10px 15px;
 }
 
@@ -465,7 +491,7 @@
 
     font-family: "Poppins", sans-serif;
     font-weight: 700;
-    font-size: 24;
+    font-size: 16px;
     margin: 10px 15px;
 }
 
