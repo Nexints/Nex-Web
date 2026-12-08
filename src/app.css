@@ -35,3 +35,9 @@
 .customCSS:hover {
     box-shadow: 0 0 10px #000000;
 }
+
+/* Preserve the original V3 cyan hover glow on content cards. */
+.dark .animate-fade-in-up.rounded-3xl:hover,
+.dark .customDarkCSS:hover {
+    box-shadow: 0 0 10px #00ffff;
+}
