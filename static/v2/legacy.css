@@ -1,0 +1,500 @@
+.legacy-v2 { min-height: 100vh; font-family: initial; }
+.legacy-v2 p { margin: 1em 0; }
+/* website lol*/
+
+.legacy-v2 {
+    padding: 0 0;
+    margin: 0 0;
+    background-color: #000000;
+}
+
+/* The content shown on screen */
+.legacy-v2 .content {
+    max-height: 0px;
+    max-width: 148px;
+    min-width: 148px;
+    min-height: 0px;
+    width: auto;
+    transition: all 0.5s ease;
+    overflow: hidden;
+}
+
+.legacy-v2 .contentpad {
+    interpolate-size: allow-keywords;
+    max-height: 250px;
+    max-width: 500px;
+    min-height: 250px;
+    transition: all 0.5s ease;
+    overflow-x: hidden;
+    /* Hide horizontal scrollbar */
+    overflow-y: scroll;
+    /* Add vertical scrollbar */
+    width: calc-size(auto, size);
+    scrollbar-width: thin;
+    scrollbar-gutter: stable both-edges;
+    scrollbar-color: #00ffff40 #00000040;
+}
+
+/* Copyright Disclaimer */
+.legacy-v2 .disclaimer {
+    max-height: 300px;
+    max-width: 500px;
+    min-height: 300px;
+}
+
+/* The content shown on screen */
+.legacy-v2 .main {
+    display: -ms-flexbox;
+    /* IE10 */
+    display: flex;
+    -ms-flex-wrap: wrap;
+    /* IE10 */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main card element */
+.legacy-v2 .cardoutline {
+    flex-direction: column;
+    background-color: #00000045;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1000px;
+    border-radius: 25px;
+    transition: all 0.5s;
+    padding: 0px 0px;
+    text-align: center;
+    margin: 20px 20px;
+}
+
+.legacy-v2 .cardoutlinepad {
+    flex-direction: column;
+    background-color: #00000045;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1000px;
+    border-radius: 25px;
+    padding: 20px 20px;
+    transition: all 0.5s ease;
+    margin: 20px 20px;
+    backdrop-filter: blur(10px);
+}
+
+.legacy-v2 .cardoutlinepad:hover {
+    transform: scale(1.02);
+    background-color: #00000055;
+    box-shadow: 0 0 10px #00ffff;
+    backdrop-filter: blur(20px);
+}
+
+/* Navigation bar. */
+.legacy-v2 .navbar {
+    display: absolute;
+    overflow: hidden;
+    background-color: #00000045;
+    position: fixed;
+    /* Set the navbar to fixed position */
+    top: 0;
+    /* Position the navbar at the top of the page */
+    width: auto;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    /* Full width */
+    z-index: 1;
+    opacity: 0;
+    max-height: 0px;
+    transition: all 0.5s ease;
+    border-radius: 0px 0px 25px 25px;
+}
+
+.legacy-v2 .navbarpad {
+    display: absolute;
+    overflow: hidden;
+    background-color: #00000045;
+    position: fixed;
+    /* Set the navbar to fixed position */
+    top: 0;
+    /* Position the navbar at the top of the page */
+    width: fit-content;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    /* Full width */
+    z-index: 1;
+    max-height: 80px;
+    transition: all 0.5s ease;
+    border-radius: 0px 0px 25px 25px;
+    backdrop-filter: blur(10px);
+}
+
+.legacy-v2 .navbarpad:hover {
+    background-color: #00000055;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px #00ffff;
+    transform: translate(-50%, 0%) scale(1.02);
+}
+
+@media screen and (max-width: 600px) {
+    .legacy-v2 .centered {
+        flex-flow: column;
+    }
+
+    .legacy-v2 .navbarpad {
+        width: 80%;
+        overflow: hidden;
+    }
+
+    .legacy-v2 .navbarpad:hover {
+        width: 80%;
+        max-height: 160px;
+        overflow: auto;
+        scrollbar-width: thin;
+        scrollbar-gutter: stable both-edges;
+        scrollbar-color: #00ffff40 #00000040;
+    }
+}
+
+.legacy-v2 .footer {
+    display: absolute;
+    overflow: hidden;
+    background-color: #00000045;
+    position: fixed;
+    /* Set the navbar to fixed position */
+    bottom: 0;
+    /* Position the navbar at the top of the page */
+    width: auto;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    /* Full width */
+    z-index: 1;
+    opacity: 0;
+    max-height: 0px;
+    transition: all 0.5s ease;
+    border-radius: 0px 0px 25px 25px;
+}
+
+.legacy-v2 .footerpad {
+    display: absolute;
+    overflow: hidden;
+    background-color: #00000045;
+    position: fixed;
+    /* Set the navbar to fixed position */
+    bottom: 0;
+    /* Position the navbar at the top of the page */
+    width: fit-content;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    /* Full width */
+    z-index: 1;
+    max-height: 80px;
+    transition: all 0.5s ease;
+    border-radius: 25px 25px 0px 0px;
+    backdrop-filter: blur(10px);
+}
+
+.legacy-v2 .footerpad:hover {
+    background-color: #00000055;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px #00ffff;
+    transform: translate(-50%, 0%) scale(1.02);
+}
+
+/* Centered Container */
+.legacy-v2 .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 0;
+}
+
+/* Title CSS */
+.legacy-v2 .title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 36;
+    margin: 10px 15px;
+}
+
+/* Header CSS */
+.legacy-v2 .header {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 24;
+    margin: 10px 15px;
+}
+
+.legacy-v2 .margin {
+    margin: 15px 15px;
+}
+
+/* Spacing */
+.legacy-v2 .br {
+    min-height: 0px;
+    transition: all 0.5s ease;
+}
+
+.legacy-v2 .brpad {
+    min-height: 15px;
+    transition: all 0.5s ease;
+}
+
+.legacy-v2 .hidden {
+    display: none;
+}
+
+/* Button CSS */
+.legacy-v2 .button {
+
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    color: white;
+    border-radius: 15px 15px 15px 15px;
+    border: none;
+    transition: all 0.5s ease;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    z-index: 0;
+    white-space: nowrap;
+}
+
+
+.legacy-v2 .button:hover {
+    transform: scale(1.05);
+    background-color: #000000;
+    box-shadow: 0 0 10px #00ffff;
+    z-index: 1;
+}
+
+.legacy-v2 .button::before {
+    content: '';
+    position: absolute;
+    top: -200%;
+    left: 0%;
+    width: 200%;
+    height: 600%;
+    background: linear-gradient(90deg,
+            transparent,
+            transparent 30%,
+            rgba(0, 255, 255, 0.3));
+    transform: rotate(-135deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.legacy-v2 .button:hover::before {
+    opacity: 1;
+    transform: rotate(-135deg) translateX(-55%);
+}
+
+.legacy-v2 .button:after {
+    content: '';
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0);
+    transform: rotate(0deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.legacy-v2 .button:active:after {
+    opacity: 0.2;
+    transition: all 0s;
+}
+
+/* Padded button CSS */
+.legacy-v2 .buttonpad {
+
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff00;
+    color: white;
+    border-radius: 15px 15px 15px 15px;
+    border: none;
+    transition: all 0.5s ease;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    z-index: 0;
+    white-space: nowrap;
+}
+
+.legacy-v2 .buttonpad:hover {
+    transform: scale(1.05);
+    background-color: #00000040;
+    box-shadow: 0 0 10px rgb(192, 0, 255);
+    z-index: 1;
+}
+
+.legacy-v2 .buttonpad::before {
+    content: '';
+    position: absolute;
+    top: -200%;
+    left: 0%;
+    width: 200%;
+    height: 600%;
+    background: linear-gradient(90deg,
+            transparent,
+            transparent 30%,
+            rgba(192, 0, 255, 0.3));
+    transform: rotate(-135deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.legacy-v2 .buttonpad:hover::before {
+    opacity: 1;
+    transform: rotate(-135deg) translateX(-55%);
+}
+
+.legacy-v2 .buttonpad:after {
+    content: '';
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0);
+    transform: rotate(0deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.legacy-v2 .buttonpad:active:after {
+    opacity: 0.2;
+    transition: all 0s;
+}
+
+/* Transition CSS... dunno when its used lol */
+.legacy-v2 .transition {
+
+    transition: all 0.5s ease;
+}
+
+/* Adds white centered text to everything. */
+.legacy-v2 .centeredText {
+    text-align: center;
+    position: relative;
+    color: white;
+    text-shadow: 0px 0px 10px rgb(255, 255, 255);
+}
+
+.legacy-v2 .centeredLink {
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.5s ease;
+    background-color: #00000040;
+    border-radius: 10px;
+    margin: 0px 2px;
+    padding: 5px 10px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    z-index: 0;
+}
+
+.legacy-v2 .centeredLink:hover {
+    background-color: #00000080;
+    box-shadow: 0 0 10px #00ffff;
+    transform: scale(1.02);
+    z-index: 1;
+}
+
+.legacy-v2 .centeredLinks {
+    display: flex;
+    /* Enables CSS flexbox */
+    justify-content: center;
+    /* Centers horizontally */
+    align-items: center;
+    border-radius: 25px;
+    flex-flow: column;
+}
+
+/* Background. */
+.legacy-v2 .bg {
+    background-color: #00000000;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    transition: background-color 0.5s ease;
+}
+
+.legacy-v2 .bgpad {
+    background-color: #00000080;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    transition: background-color 0.5s ease;
+}
+
+/* Background. */
+.legacy-v2 .bgimage {
+    background-image: url("/background.png");
+    background-color: #00000080;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.legacy-v2 .pad {
+    padding: 20px 20px;
+}
+
+/* Description (font */
+.legacy-v2 .desc {
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 24;
+    margin: 10px 15px;
+}
+
+.legacy-v2 .centered {
+    display: flex;
+    /* Enables CSS flexbox */
+    justify-content: center;
+    /* Centers horizontally */
+    align-items: center;
+    transition: all 0.5s ease;
+    border-radius: 25px;
+}
+
+.legacy-v2 .text {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    padding: 0px 15px;
+}
+
+.legacy-v2 .roundedbg {
+    flex-direction: column;
+    background-color: #454545;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1000px;
+    border-radius: 25px;
+}
+
+/* Character Name */
+.legacy-v2 .hidden {
+    opacity: 0%;
+}
