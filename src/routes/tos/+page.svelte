@@ -22,7 +22,7 @@
         },
         terms: {
             name: "Nexint Terms and Conditions",
-            version: "Version 5.1.0",
+            version: "Version 5.2.0",
             lastUpdated: "December 8, 2026",
             content: [
                 {
@@ -53,15 +53,15 @@
                     "content": [
                         "I am an independent creator, not a lawyer. The Community Guidelines above retain my original wording. The Legal Terms below were drafted with generative AI assistance to express my licensing intentions and have not been professionally reviewed by a lawyer.",
                         "The Community Guidelines are an informal summary. If they conflict with the Legal Terms, the Legal Terms govern. Mandatory law, applicable asset-specific licences and express written agreements take precedence within their respective scope.",
-                        "These terms govern permissions granted by Nexint and service use where adequate notice and legally required acceptance have occurred. Merely visiting a website does not necessarily establish acceptance of every contractual provision."
+                        "These terms govern permissions granted by Nexint and service use where adequate notice and legally required acceptance have occurred. Contractual obligations apply only where validly incorporated and accepted. Electronic acceptance may be used in accordance with Ontario's Electronic Commerce Act, 2000. Merely visiting a website does not establish acceptance of every contractual provision. Where consumer legislation requires express acceptance, prescribed disclosures, a copy of the agreement or cancellation rights, those requirements prevail."
                     ]
                 },
                 {
                     "name": "Definitions and Ownership",
                     "content": [
                         "Nexint means the individual creator and operator publishing under the Nexint name and associated brands. Products include charts, music, recordings, videos, software and other materials; Services include websites, bots, APIs and hosted applications.",
-                        "Nexint retains intellectual property rights in its own contributions. Third-party music, game assets, engines and collaborative contributions remain subject to their respective rights holders. No permission is granted over rights Nexint does not own or control.",
-                        "Nothing in these terms restricts fair dealing, statutory exceptions, mandatory consumer rights or other rights that cannot lawfully be waived."
+                        "Nexint retains intellectual property rights in its own contributions. Third-party music, game assets, engines and collaborative contributions remain subject to their respective rights holders. No permission is granted over rights Nexint does not own or control. Moral rights remain with their respective holders and are not assigned or generally waived by this licence. Nexint consents to modifications reasonably necessary for the expressly permitted uses only to the extent Nexint holds the relevant moral rights.",
+                        "The restrictions in this licence apply to uses relying on permission from Nexint. They do not prohibit independently lawful uses, including fair dealing under sections 29 to 29.2 of the Canadian Copyright Act, non-commercial user-generated content under section 29.21 where its conditions are satisfied, or other applicable statutory exceptions. Mandatory consumer rights remain unaffected."
                     ]
                 },
                 {
@@ -76,7 +76,7 @@
                     "name": "Attribution and Reuse",
                     "content": [
                         "Public reuse requires clear attribution to Nexint and a direct link to the original asset in the title, description, credits or another reasonably prominent location. A link to https://sono.nexint.ca/levels or https://nexint.ca/charts is sufficient for charts. Private use does not require public attribution.",
-                        "A transformative work must contribute substantial original expression in good faith rather than merely repackaging Nexint material. Original chart gameplay is expressly permitted regardless of this general test. Attribution alone does not authorize otherwise prohibited copying or redistribution.",
+                        "A transformative work must contribute substantial original expression in good faith rather than merely repackaging Nexint material. Original chart gameplay is expressly permitted regardless of this general test. For clarity, this contractual reuse standard is not a definition of fair dealing under Canadian law. Attribution alone does not authorize otherwise prohibited copying or redistribution.",
                         "Where a separate licence specifies different attribution or reuse conditions, follow that licence. For collaborations, contact Nexint or the collaborator and obtain authorization from the relevant rights holders unless existing permissions already cover the use."
                     ]
                 },
@@ -107,15 +107,15 @@
                 {
                     "name": "Notice, Correction and Termination",
                     "content": [
-                        "For violations of these terms or applicable platform rules, including continued harassment, Nexint may send a notice by email or direct message identifying the breach and reasonable corrective action. The seven-day correction period begins when the notice is sent. Correction within that period prevents disciplinary termination for that breach.",
+                        "For violations of these terms or applicable platform rules, including continued harassment, Nexint may send a notice by email or direct message identifying the breach and reasonable corrective action. The seven-day correction period begins when notice is sent to a reasonably current contact address or account, provided the notice is not known to have failed delivery. Where delivery fails, Nexint will make reasonable efforts to resend it before disciplinary termination. Any longer period required by law prevails. Correction within that period prevents disciplinary termination for that breach.",
                         "If the breach remains uncorrected after seven days, Nexint may terminate the affected permission or access. Restrictions should be proportionate to the breach. Temporary protective measures may be taken earlier only where reasonably necessary to address immediate security, safety or legal risks; ordinary breaches retain the correction period.",
-                        "Termination does not extinguish independent licences or statutory rights. Following valid termination, cease uses dependent on the terminated permission to the extent required by law. Contact business@nexint.ca to challenge a restriction or seek reinstatement."
+                        "Termination does not extinguish independent licences or statutory rights. Nothing prevents either party from seeking urgent relief or exercising statutory remedies where available. A contractual breach does not, by itself, establish copyright infringement. Following valid termination, cease uses dependent on the terminated permission to the extent required by law. Contact business@nexint.ca to challenge a restriction or seek reinstatement."
                     ]
                 },
                 {
                     "name": "Changes to These Terms",
                     "content": [
-                        "Amendments take effect no earlier than 14 days after publication, subject to additional notice or consent required by law. Material changes will be identified by an updated version and publication date.",
+                        "Amendments take effect no earlier than 14 days after publication, subject to additional notice or consent required by law. Material changes will be identified by an updated version and publication date. Where legally required, Nexint will provide direct notice and obtain affirmative acceptance before applying changes to an existing agreement.",
                         "Amendments apply prospectively and do not retroactively invalidate previously authorized uses or override separate licences. Continued use constitutes acceptance only where legally sufficient; any separately required consent must be obtained."
                     ]
                 },
@@ -124,13 +124,13 @@
                     "content": [
                         "To the maximum extent permitted by applicable law, products and services are provided as is and as available, without express or implied warranties, including merchantability, fitness for a particular purpose and non-infringement. Nexint does not warrant that third-party rights have been cleared for your intended use.",
                         "To the extent permitted by law, Nexint is not liable for indirect, incidental, special or consequential damages, including loss of profits, revenue or data, arising from use, inability to use or lawful termination of products or services, whether in contract, tort or otherwise.",
-                        "Nothing excludes liability for fraud, wilful misconduct or any liability, warranty or remedy that cannot lawfully be excluded. You remain responsible for obtaining third-party permissions needed for your use. Dispute copyright claims only on a good-faith basis supported by the relevant rights."
+                        "Nothing excludes liability for fraud, wilful misconduct or any liability, warranty or remedy that cannot lawfully be excluded. These exclusions do not override statutory consumer warranties or remedies and apply only to the extent that they are validly incorporated, applicable to the claim and enforceable under applicable law. You remain responsible for obtaining third-party permissions needed for your use. Dispute copyright claims only on a good-faith basis supported by the relevant rights."
                     ]
                 },
                 {
                     "name": "Governing Law and General Provisions",
                     "content": [
-                        "These terms are governed by Ontario law and applicable federal Canadian law. Disputes may be brought before competent courts in Ontario, without limiting mandatory consumer protections or jurisdictional rights elsewhere.",
+                        "These terms are governed by Ontario law and applicable federal Canadian law. Disputes may be brought before competent courts in Ontario, without limiting mandatory consumer protections or jurisdictional rights elsewhere. Nothing requires mandatory arbitration, waives access to courts or bars complaints to a competent regulator.",
                         "If a provision is held unenforceable, the remaining provisions continue to apply to the extent permitted by law. Failure to enforce a provision on one occasion does not waive the right to enforce it later. No partnership, agency or employment relationship is created by this licence.",
                         "For licensing, notices and disputes, contact business@nexint.ca."
                     ]
@@ -138,7 +138,7 @@
                 {
                     "name": "Privacy",
                     "content": [
-                        "The privacy policy at https://www.nexint.ca/privacy/ explains personal data handling. Acceptance of these terms does not replace separate consent required by law. Analytics opt-outs are available in supported projects, including MikuBot. Privacy inquiries may be directed to business@nexint.ca."
+                        "The privacy policy at https://www.nexint.ca/privacy/ explains personal data handling. Where the Personal Information Protection and Electronic Documents Act (PIPEDA) or other applicable privacy legislation applies, personal information must be handled in accordance with that legislation. Acceptance of these terms does not replace meaningful consent where required. Consent may be withdrawn subject to applicable legal or contractual restrictions and reasonable notice. Requests for access or correction and privacy complaints may be directed to the contact below. Analytics opt-outs are available in supported projects, including MikuBot. Privacy inquiries may be directed to business@nexint.ca."
                     ]
                 }
             ],
