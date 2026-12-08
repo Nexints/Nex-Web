@@ -28,7 +28,7 @@
     }
 </script>
 
-<div class="relative">
+<div class="relative z-30">
     <nav
     class={`mx-auto my-2 w-[calc(100%-1.5rem)] max-w-6xl rounded-full
     bg-blue-200/75 p-2 backdrop-blur-md
@@ -143,7 +143,7 @@
         <!-- menu -->
         <div
             class={`absolute left-1/2 top-16 z-50
-		flex w-[min(90vw,28rem)] -translate-x-1/2 flex-col gap-3
+		flex max-h-[calc(100dvh-5rem)] overflow-y-auto w-[min(90vw,28rem)] -translate-x-1/2 flex-col gap-3
 		rounded-2xl bg-blue-100/80 p-4
 		backdrop-blur-md
 		dark:bg-blue-700/50

@@ -61,9 +61,9 @@
 </script>
 
 <section
-    class="animate-fade-in-up mx-auto w-full max-w-7xl px-6 py-10 md:px-10 lg:px-12"
+    class="animate-fade-in-up mx-auto w-full max-w-7xl min-w-0 px-3 py-6 sm:px-6 sm:py-10 md:px-10 lg:px-12"
 >
-    <div class="mx-auto max-w-screen-xl px-5 md:px-20">
+    <div class="mx-auto max-w-screen-xl px-1 sm:px-5 md:px-20">
         <!-- Navigation -->
         <a
             href={home}
@@ -99,7 +99,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
             {#each CONFIG.error.content as term, idx (idx)}
                 <div
-                    class={`flex flex-col md:text-left z-10 animate-fade-in-up delay-${idx} hover:animate-fade-in-up bg-white/75 hover:bg-white dark:bg-black/25 dark:hover:bg-black/50 dark:hover:backdrop-blur-md group rounded-3xl px-6 py-6 ring ring-gray-900/5 transition duration-500 hover:shadow-xl relative overflow-hidden`}
+                    class={`flex flex-col md:text-left z-10 animate-fade-in-up delay-${idx} hover:animate-fade-in-up bg-white/75 hover:bg-white dark:bg-black/25 dark:hover:bg-black/50 dark:hover:backdrop-blur-md group min-w-0 [overflow-wrap:anywhere] rounded-3xl px-4 sm:px-6 py-6 ring ring-gray-900/5 transition duration-500 hover:shadow-xl relative overflow-hidden`}
                 >
                     <p
                         class="text-black text-center dark:text-cyan-200 text-xl"
@@ -123,7 +123,7 @@
         <div class="grid grid-cols-1 gap-8 mt-10">
             {#each CONFIG.error.disclaimer as term, idx (idx)}
                 <div
-                    class={`flex flex-col md:text-left z-10 animate-fade-in-up delay-${idx} hover:animate-fade-in-up bg-white/75 hover:bg-white dark:bg-black/25 dark:hover:bg-black/50 dark:hover:backdrop-blur-md group rounded-3xl px-6 py-6 ring ring-gray-900/5 transition duration-500 hover:shadow-xl relative overflow-hidden`}
+                    class={`flex flex-col md:text-left z-10 animate-fade-in-up delay-${idx} hover:animate-fade-in-up bg-white/75 hover:bg-white dark:bg-black/25 dark:hover:bg-black/50 dark:hover:backdrop-blur-md group min-w-0 [overflow-wrap:anywhere] rounded-3xl px-4 sm:px-6 py-6 ring ring-gray-900/5 transition duration-500 hover:shadow-xl relative overflow-hidden`}
                 >
                     <p
                         class="text-black text-center dark:text-cyan-200 text-xl"

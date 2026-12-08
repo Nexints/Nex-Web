@@ -109,8 +109,8 @@
 </script>
 
 
-<section class="animate-fade-in-up mx-auto w-full max-w-7xl px-6 py-10 md:px-10 lg:px-12">
-	<div class="mx-auto max-w-screen-xl px-5 md:px-20">
+<section class="animate-fade-in-up mx-auto w-full max-w-7xl min-w-0 px-3 py-6 sm:px-6 sm:py-10 md:px-10 lg:px-12">
+	<div class="mx-auto max-w-screen-xl px-1 sm:px-5 md:px-20">
         <div class="flex flex-row md:flex-row items-center gap-12 relative mt-5">
             <div class="w-full md:text-left text-center z-10 delay-100">
                 <p class="text-black dark:text-cyan-100 mt-2 text-4xl">
@@ -129,7 +129,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
             {#each CONFIG.about.content as term, idx (idx)}
                 <div
-                    class="flex flex-col md:text-left z-10 animate-fade-in-up hover:animate-fade-in-up bg-white/75 hover:bg-white dark:bg-black/25 dark:hover:bg-black/50 dark:hover:backdrop-blur-md group rounded-3xl px-6 py-6 ring ring-gray-900/5 transition duration-500 hover:shadow-xl relative overflow-hidden"
+                    class="flex flex-col md:text-left z-10 animate-fade-in-up hover:animate-fade-in-up bg-white/75 hover:bg-white dark:bg-black/25 dark:hover:bg-black/50 dark:hover:backdrop-blur-md group min-w-0 [overflow-wrap:anywhere] rounded-3xl px-4 sm:px-6 py-6 ring ring-gray-900/5 transition duration-500 hover:shadow-xl relative overflow-hidden"
                     class:customDarkCSS={false}
                     style:animation-delay={`${idx * 100}ms`}
                 >

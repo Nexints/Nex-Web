@@ -45,7 +45,7 @@
         class="flex flex-col items-center justify-center gap-6 md:flex-row md:gap-12"
       >
         <div
-          class={`w-64 h-64 rounded-full p-1 bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 shadow-2xl relative group ${theme.isDarkMode ? "customDarkCSS" : ""} transition duration-500`}
+          class={`w-48 h-48 sm:w-64 sm:h-64 shrink-0 rounded-full p-1 bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 shadow-2xl relative group ${theme.isDarkMode ? "customDarkCSS" : ""} transition duration-500`}
         >
           <div
             class="w-full h-full bg-cyan-200 rounded-full overflow-hidden flex items-center justify-center relative transition-colors duration-500"
@@ -59,7 +59,7 @@
         </div>
 
         <div
-          class="md:w-2/3 text-center md:text-left z-10 animate-fade-in-up delay-100 hover:animate-fade-in-up"
+          class="min-w-0 w-full md:w-2/3 text-center md:text-left z-10 animate-fade-in-up delay-100 hover:animate-fade-in-up"
         >
           <div
             class={`bg-white dark:bg-black/50 dark:hover:backdrop-blur-md ${theme.isDarkMode ? "customDarkCSS" : ""} rounded-4xl px-6 py-8 ring shadow-xl ring-gray-900/5 transition duration-500 hover:scale-105`}
