@@ -102,7 +102,7 @@
 
 <svelte:head>
     <title>Nexint's Website</title>
-    <link rel="stylesheet" href="/v2/legacy.css" />
+    <link rel="stylesheet" href="/v2/legacy.css?v=3" />
 </svelte:head>
 
 <div class="legacy-v2">
