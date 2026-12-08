@@ -2,9 +2,35 @@ import adapter from '@sveltejs/adapter-node';
 import tailwindcss from '@tailwindcss/vite';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
+import redirects from './config/redirects.js';
+
+function redirectMiddleware(request, response, next) {
+    const redirect = redirects.getRedirect(request.url);
+
+    if (!redirect) return next();
+
+    response.writeHead(redirect.status, {
+        Location: redirect.location
+    });
+
+    response.end();
+}
+
+const redirectPlugin = {
+    name: 'nex-web-redirects',
+
+    configureServer(server) {
+        server.middlewares.use(redirectMiddleware);
+    },
+
+    configurePreviewServer(server) {
+        server.middlewares.use(redirectMiddleware);
+    }
+};
 
 export default defineConfig({
 	plugins: [
+        redirectPlugin,
         tailwindcss(),
 		sveltekit({
 			compilerOptions: {
