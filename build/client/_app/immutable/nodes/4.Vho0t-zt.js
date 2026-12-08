@@ -1,0 +1,1 @@
+import{E as e,H as t,M as n,P as r,T as i,b as a,u as o}from"../chunks/Ij_IuYuB.js";function s(s,c){var l=e();o(`oq8wee`,e=>{t(()=>{n.title=`Nexint's Website`})});var u=r(l);a(u,()=>c.children),i(s,l)}export{s as component};

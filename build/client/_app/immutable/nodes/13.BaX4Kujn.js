@@ -1,0 +1,1 @@
+import{D as e,H as t,M as n,T as r,u as i}from"../chunks/Ij_IuYuB.js";/* empty css                */var a=e(`<div class="legacy-v2"><div><div class="bgimage"></div></div></div>`);function o(e){var o=a();i(`d4hp6i`,e=>{t(()=>{n.title=`Nexint's Website`})}),r(e,o)}export{o as component};

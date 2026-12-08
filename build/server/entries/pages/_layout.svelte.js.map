@@ -1,0 +1,1 @@
+{"version":3,"file":"_layout.svelte.js","names":[],"sources":["../../../../src/routes/+layout.svelte"],"sourcesContent":["<script>\r\n    let { children } = $props();\r\n</script>\r\n\r\n{@render children()}\r\n"],"mappings":";;AAAA,SAAA,QAAA,YAAA,SAAA;CACI,IAAI,EAAE,aAAU;CAGX,SAAQ,UAAA;;AAFT"}
