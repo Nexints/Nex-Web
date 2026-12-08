@@ -15,6 +15,7 @@
 
     const navItems = [
         { href: "/", label: "Home" },
+        { href: "https://sono.nexint.ca/levels", label: "Charts" },
         { href: "/about", label: "About" },
         { href: "/portfolio", label: "Portfolio" },
         { href: "/tos", label: "Terms" },
