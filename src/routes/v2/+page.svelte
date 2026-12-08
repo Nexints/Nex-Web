@@ -359,8 +359,8 @@
                                 Websites!
                             </p>
                             <div class={"centeredLinks " + stuff}>
-                                <a class={"centeredText centeredLink " + stuff} href="https://nexint.ca/">
-                                    https://nexint.ca/ - Main Website
+                                <a class={"centeredText centeredLink " + stuff} href="/">
+                                    Main Website
                                 </a>
                                 <a class={"centeredText centeredLink " + stuff} href="https://nexint.org/">
                                     https://nexint.org/ - Alt URL

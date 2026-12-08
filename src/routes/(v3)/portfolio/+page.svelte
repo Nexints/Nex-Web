@@ -58,7 +58,7 @@
                                 "My entire channel (@Nexint on YT), plus the website associated with it!",
                             keywords: ["HTML", "CSS", "NextJS"],
                             type: "Software Frontend",
-                            url: "https://nexint.ca/",
+                            url: "/",
                             color: "hover:bg-purple-200 dark:hover:bg-purple-800",
                             iconColor:
                                 "bg-gradient-to-tr from-blue-500 to-purple-500",

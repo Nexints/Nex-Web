@@ -89,15 +89,15 @@
                     name: "Other Website Versions",
                     content: [
                         {
-                            content: "V3: https://nexint.ca/",
-                            link: "https://nexint.ca/"
+                            content: "V3: /",
+                            link: "/"
                         },
                         {
-                            content: "V2: https://nexint.ca/v2/",
+                            content: "V2: /v2/",
                             link: "/v2/"
                         },
                         {
-                            content: "V1: https://nexint.ca/v1/index.html",
+                            content: "V1: /v1/index.html",
                             link: "/v1/index.html"
                         },
                     ],
