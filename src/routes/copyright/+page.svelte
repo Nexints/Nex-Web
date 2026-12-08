@@ -22,33 +22,24 @@
         },
         copyright: {
             name: "Copyright Notice",
-            version: "Version 1.1.0",
-            lastUpdated: "2/22/2026",
+            version: "Version 2.0.0",
+            lastUpdated: "December 8, 2026",
             content: [
                 {
-                    name: "Note:",
-                    content: [
-                        "My Terms and Conditions are a simplified document for sake of berevity that is not legally binding.",
-                        "You must not indicate, whether implied or otherwise, that you are affiliated with me, unless given explicit permission.",
-                        "Unless otherwise specified, I still maintain all rights to all of my content.",
-                        "Any of my terms can be updated at any time, for any reason, and all use cases must fall under my new terms effective immediately.",
-                        "I hold the right to revoke or allow any access to my content, for any reason, regardless of T&C.",
-                        "I do not guararantee ANY liability, nor availability, of any piece of content I make on the internet.",
-                        "Anything I own under the Nexint branding is protected by copyright law, and is not allowed to be used. This includes banners and other assets.",
-                    ],
+                    "name": "Copyright and Permissions",
+                    "content": [
+                        "Nexint reserves all rights in material it owns, except where permission is granted under the Nexint Terms and Conditions, an applicable asset-specific licence, written authorization or applicable law.",
+                        "Third-party and collaborative material remains subject to the rights of its respective owners. Do not imply affiliation or endorsement without authorization.",
+                        "For permitted uses, attribution, commercial eligibility, enforcement and changes, see https://nexint.ca/tos. This notice does not override those terms or separate licences."
+                    ]
                 },
                 {
-                    name: "Legal Disclaimer:",
-                    content: [
-                        `Notwithstanding any other term or condition of the Nexint T&C + the Nexint Copyright Notice, everything produced under "Nexint" and / or sub-brands is provided "AS IS" and there are no
-                                warranties, representations, or conditions of any kind, oral or written, express of implied, in fact or in law, including the implied warranties or conditions of merchantable quality, fitness
-                                for a particular purpose, enforceability, validity and non-infringement and those arising by statue or otherwise in law or from a course of dealing or usage of trade. In no event shall I be
-                                liable, whether in contract (including fundamental breach and breach of a fundamental term), tort (including negligince) or otherwise, for damages (including direct, indirect, incidental,
-                                consequential, special, puntiive, exemplary and aggrivated damages and damages for loss of use, profits or revenue or failure to realize expected outcomes) or any other remedy relating to
-                                this agreement, including the termination of this agreement by Nexint. This condition also applies to every single product or service licensed under Nexint's sub brands, inclduing but not
-                                limited to: CloudRay, OpenBot, MikuBot.`,
-                    ],
-                },
+                    "name": "Legal Disclaimer",
+                    "content": [
+                        "Products and services are provided as is and as available, subject to the warranty and liability provisions in the Nexint Terms and Conditions and mandatory applicable law.",
+                        "For copyright or licensing inquiries, contact business@nexint.ca."
+                    ]
+                }
             ],
         },
         backgrounds: {
