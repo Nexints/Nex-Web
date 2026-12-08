@@ -98,11 +98,14 @@ Background div!
 
     <!-- Actual site -->
     <div class="relative z-10 flex min-h-screen flex-col">
-        <Navbar {darkMode} {toggleDarkMode} />
-
-        <div class="mx-auto my-2 w-[calc(100%-1.5rem)] max-w-6xl rounded-2xl bg-amber-100/90 px-4 py-2 text-center text-sm text-amber-900 dark:bg-amber-950/80 dark:text-amber-200">
-            This website is a work in progress!
+        <div
+            class="border-b border-amber-300 bg-amber-100
+             px-4 py-2 text-center text-sm font-semibold text-amber-950"
+        >
+            This website is a WIP! Expect bugs :P
         </div>
+
+        <Navbar {darkMode} {toggleDarkMode} />
 
         <main class="flex min-w-0 flex-1">
             {@render children()}
